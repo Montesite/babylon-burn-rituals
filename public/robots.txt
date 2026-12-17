@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://babylonburn.com.br/sitemap.xml
+Sitemap: https://tabacariababylonburn.com.br/sitemap.xml
